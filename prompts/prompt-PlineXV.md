@@ -12,4 +12,4 @@ Si tu hésites, explique pourquoi après le texte.
 
 # Texte
 
-Texte utilisé : data/pline-livre15-texte.md 
+Texte utilisé : data/Pline-LivreXV.md
