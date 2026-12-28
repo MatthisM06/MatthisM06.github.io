@@ -22,3 +22,8 @@ Claude : explications sur GitHub ; problèmes techniques dont il n'avait pas ét
 - « romain » balisé comme lieu : erreur, c'est un ethnonyme, comme il le dit lui-même. Il n'a pas su faire la différence en un lieu et le nom d'un peuple habitant dans ce même lieu.
 - Les dates ne sont pas encadrées de la même manière partout : "<date>440 de Rome</date>" puis "l'an de Rome <date>173</date>".
 - Dans la seconde version du prompt, il sera précisé de ne baliser que les noms propres de lieux, ainsi que les expressions entières qui désignent les dates ou datations.
+
+
+### Résultat du deuxième prompt (data/resultat-plineXV-02.md)
+- Réussi : "romains" n'est plus considéré comme un lieu, les dates sont toutes balisées en comprenant l'expression qui les désigne, le règne de Tarquin et le consulat de Pompée sont désormés balisés comme des dates.
+- Exception : "L'an de Rome 505, étant consuls Appius Claudius, petit-fils d'Appius Caecus, et L. Junius" ne balise que "L'an de Rome 505" et non la suite, pourtant indicatrice de datation chez les Romains.
