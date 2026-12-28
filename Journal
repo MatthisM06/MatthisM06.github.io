@@ -23,7 +23,19 @@ Claude : explications sur GitHub ; problèmes techniques dont il n'avait pas ét
 - Les dates ne sont pas encadrées de la même manière partout : "<date>440 de Rome</date>" puis "l'an de Rome <date>173</date>".
 - Dans la seconde version du prompt, il sera précisé de ne baliser que les noms propres de lieux, ainsi que les expressions entières qui désignent les dates ou datations.
 
-
 ### Résultat du deuxième prompt (data/resultat-plineXV-02.md)
 - Réussi : "romains" n'est plus considéré comme un lieu, les dates sont toutes balisées en comprenant l'expression qui les désigne, le règne de Tarquin et le consulat de Pompée sont désormés balisés comme des dates.
 - Exception : "L'an de Rome 505, étant consuls Appius Claudius, petit-fils d'Appius Caecus, et L. Junius" ne balise que "L'an de Rome 505" et non la suite, pourtant indicatrice de datation chez les Romains.
+
+
+## 2026-12-29 : deuxième texte, Virgile
+
+### Choix du texte
+- Je voulais un texte ancien sur le raisin et le vin. J'ai d'abord pensé à Hésiode, mais son passage sur les vendanges ne nomme pas de types de vignes.
+- J'ai choisi Virgile, Géorgiques II, v. 89-108, qui en énumère plusieurs.
+
+### Prompt (prompts/prompt-virgile.md)
+- Adapté du deuxième prompt utilisé pour Pline : je garde les lieux et je remplace les dates par les vignes et les vins.
+
+### Avant de lancer
+- Je pense que Mistral risque de se tromper sur la désignation "notre Falerne" qui désigne en fait presque affectueusement "notre vin de Falerne".
