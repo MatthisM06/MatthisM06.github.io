@@ -5,14 +5,20 @@
 - Choix d'un passage de Pline l'Ancien, livre XV, sur l'huile l'olivier (site remacle.org).
 
 ### Choix
-- Pourquoi ce texte : [Interêt personnel, annexe aux connaissances nécessaires à mes recherches de mémoire]
-- Ma première idée était de chercher les lieux et les dates, parce que [ces données sont très présente dans ce passage].
-- Balises TEI placeName et date : [suivre la trame du cours]
+- Pourquoi ce texte : Interêt personnel, annexe aux connaissances nécessaires à mes recherches de mémoire.
+- Ma première idée était de chercher les lieux et les dates, parce que ces données sont très présente dans ce passage.
+- Balises TEI placeName et date : suivre la trame du cours.
 - Nom du prompt avec « plineXV » : pour relier chaque demande à sa réponse.
 
 ### Ce que j'attends
-- Chances de réussites : [a trouver la plupart des lieux et dates demandées]
-- Risque d'erreurs : [prendre "l'an 440 de Rome" pour une indication géographique]
+- Chances de réussites : a trouver la plupart des lieux et dates demandées.
+- Risque d'erreurs : prendre "l'an 440 de Rome" pour une indication géographique.
 
 ### Aide utilisée
-Claude : explications sur GitHub [problèmes techniques dont il n'avait pas été fait mention dans le cours]
+Claude : explications sur GitHub ; problèmes techniques dont il n'avait pas été fait mention dans le cours
+
+### Résultat du prompt 01 (data/resultat-plineXV.md)
+- Réussi : Les lieux sont tous repérés, "Rome" dans "l'an de Rome" n'a pas été pris pour un lieu, aucune modification au texte n'a été apportée par l'IA.
+- « romain » balisé comme lieu : erreur, c'est un ethnonyme, comme il le dit lui-même. Il n'a pas su faire la différence en un lieu et le nom d'un peuple habitant dans ce même lieu.
+- Les dates ne sont pas encadrées de la même manière partout : "<date>440 de Rome</date>" puis "l'an de Rome <date>173</date>".
+- Dans la seconde version du prompt, il sera précisé de ne baliser que les noms propres de lieux, ainsi que les expressions entières qui désignent les dates ou datations.
