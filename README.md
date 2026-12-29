@@ -25,15 +25,11 @@ Virgile, Géorgiques, livre II, v. 89-108 Traduction : J. Delille dans Michaud 1
 
 Balisage inspiré de la TEI : placeName (lieux) et date (dates) pour Pline ; placeName et rs type="vigne-ou-vin" pour Virgile. Les demandes sont conservées dans le dossier prompts et les réponses sont gardées sans correction.
 
-## Vérifications d'assurance-qualité faites sur les données :
+## Vérifications faites sur les données :
 
 Relecture et comparaison avec les textes de départ. Limites connues :
 - Pline, deuxième essai : la datation par les consuls Appius Claudius et L. Junius n'est pas balisée.
-- Virgile, premier essai : « vigne » et « jus » ne sont pas balisés, alors que Mistral dit avoir balisé « jus ».
-
-## Autres informations contextuelles :
-
-TD M2 Antiquités numériques 2026-27, Université Lyon 2. Claude.ia pour certaines explications de base sur le logiciel afin de bien me remémorer comment il fonctionnais. 
+- Virgile, premier essai : « vigne » et « jus » ne sont pas balisés, alors que Mistral dit avoir balisé « jus ». 
 
 # APERÇU DES DONNÉES ET FICHIERS
 
